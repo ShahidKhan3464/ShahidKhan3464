@@ -2,39 +2,34 @@
 
 ### Happy to see you here! 😄
 
-🚀 Senior React & Next.js Developer | 3+ Years of Crafting Scalable & User-Centric Web Applications 🌐
+I'm a Full-Stack Software Engineer with 4+ years of experience building scalable, reliable, and user-focused web applications.
 
-Hi there! I’m a passionate and results-driven Frontend Developer specializing in React.js and Next.js, with over 3 years of experience building high-performance, responsive, and visually stunning web applications. I thrive on transforming complex problems into seamless digital experiences that users love. 💻✨
+I work across the full-stack development lifecycle, building modern frontend applications with React.js and Next.js, developing backend services with Node.js and NestJS, and managing relational databases using PostgreSQL, Prisma, and TypeORM. I enjoy turning business requirements into practical, production-ready software solutions.
 
-🏆 Key Achievements:
+💼 PROFESSIONAL EXPERIENCE | ZAPTA Tech
+Some highlights of my work:
+• Improved application load times by 40% and SEO performance by 25% through Next.js optimization, TypeScript, SSR, and ISR.
+• Integrated Stripe payments, geolocation APIs, and secure authentication workflows.
+• Developed real-time chat features using WebSockets, supporting group messaging, live presence, and secure file uploads, contributing to 30% improved user engagement.
+• Collaborated directly with clients to translate business requirements into technical solutions and deliver features on time.
+• Built Zapier automation workflows integrating application data with Google Sheets.
 
-Star Performer Award (2023): Recognized multiple times at ZAPTA Tech for delivering high-impact frontend solutions and driving innovation.
+🛠️ TECHNICAL SKILLS
+• Frontend: React.js, Next.js, JavaScript, TypeScript, Redux Toolkit, Zustand.
+• Backend: Node.js, NestJS, Express.js, REST APIs, WebSockets, Socket.io.
+• Databases & ORMs: PostgreSQL, Prisma, TypeORM.
+• UI & Styling: Tailwind CSS, MUI, Ant Design, Shadcn/UI, Sass.
+• Performance: SSR, ISR, Core Web Vitals, Lazy Loading.
+• Tools: Git, Vite, Postman, Swagger, CI/CD, Figma, Agile/Scrum.
+• Integrations: Stripe, Zapier, Google Sheets, Geolocation APIs.
 
-Dynamic Data Visualization: Designed and implemented an interactive data visualization module, praised for its innovation and ability to enhance user engagement.
+🚀 MY APPROACH
+I believe great software engineering goes beyond writing code. It requires understanding business needs, making thoughtful technical decisions, building maintainable systems, and delivering reliable solutions.
 
-💼 Professional Experience:
-Frontend Developer | ZAPTA Tech
+🎓 EDUCATION
+BS in Software Engineering | The Islamia University | 2022
 
-Spearheaded the development of scalable and maintainable React applications, ensuring seamless user experiences across devices.
+🤝 LET'S CONNECT!
+I'm open to international and remote Full-Stack Software Engineering opportunities. I enjoy collaborating with talented teams, solving challenging problems, and building meaningful products.
 
-Collaborated with cross-functional teams to deliver projects on time, aligning with business goals and user needs.
-
-Optimized web performance, achieving faster load times and improved SEO rankings.
-
-📜 Education:
-Bachelor of Science in Software Engineering
-University of Islamia | Graduated in 2022
-
-🌟 Why Work With Me?
-Problem Solver: I excel at breaking down complex challenges into elegant, efficient solutions.
-
-User-First Mindset: I prioritize creating intuitive and engaging interfaces that delight users.
-
-Continuous Learner: Always staying ahead of the curve with the latest frontend technologies and best practices.
-
-Team Player: Collaborative and communicative, with a knack for aligning technical solutions with business objectives.
-
-🚀 Let’s Build Something Amazing!
-I’m actively seeking opportunities to contribute my expertise to innovative projects that push the boundaries of web development. Whether it’s crafting pixel-perfect UIs, optimizing performance, or architecting scalable solutions, I’m ready to bring my skills to your team. Let’s connect and create digital magic together! ✨
-
-📩 Open to: New opportunities, collaborations, and discussions about cutting-edge frontend development.
+Feel free to connect or reach out. I'd be happy to have a conversation!
