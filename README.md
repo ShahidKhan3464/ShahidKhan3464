@@ -14,11 +14,12 @@ I enjoy turning business requirements into practical, maintainable, and producti
 
 Some highlights of my work:
 
-- Improved application load times by **40%** and SEO performance by **25%** through Next.js optimization, TypeScript, SSR, and ISR.
-- Integrated Stripe payments, geolocation APIs, and secure authentication workflows.
-- Developed real-time chat features using WebSockets, supporting group messaging, live presence, and secure file uploads, contributing to **30% improved user engagement**.
-- Collaborated directly with clients to translate business requirements into technical solutions and deliver features on time.
-- Built Zapier automation workflows integrating application data with Google Sheets.
+- Optimized Next.js applications with TypeScript, SSR, and ISR, improving load times by **40%** and SEO by **25%**.
+- Built a multi-vendor e-commerce backend with NestJS, PostgreSQL, and Prisma, developing REST APIs for seller, product, buyer, and admin workflows.
+- Implemented Stripe and Cash on Delivery checkout using PaymentIntents, signed webhooks, idempotency, and PostgreSQL row-level locking for reliable concurrent transactions.
+- Integrated Stripe, geolocation APIs, and third-party services to enhance application functionality and workflows.
+- Built real-time chat with WebSockets, supporting direct/group messaging, live presence, and secure file uploads, improving user engagement by 30%.
+- Automated data workflows using Zapier and Google Sheets.
 
 ## 🛠️ Tech Stack & Tools
 
