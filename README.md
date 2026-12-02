@@ -1,68 +1,41 @@
-### Hi there 👋👋👋
-
-### Happy to see you here! 😄
+# 👋 Hi, I'm a Full-Stack Software Engineer
 
 I'm a **Full-Stack Software Engineer with 4+ years of experience** building scalable, reliable, and user-focused web applications.
 
-I work across the full-stack development lifecycle, building modern frontend applications with **React.js and Next.js**, developing backend services with **Node.js and NestJS**, and managing relational databases using **PostgreSQL, Prisma, and TypeORM**.
+My core expertise spans frontend and backend development. I build modern web applications using **React.js, Next.js, and TypeScript**, develop backend services and REST APIs using **Node.js and NestJS**, and work with relational databases such as **PostgreSQL** using Prisma and TypeORM.
 
-I enjoy turning business requirements into practical, maintainable, and production-ready software solutions.
+My experience includes building responsive applications, designing backend APIs, implementing authentication and authorization, integrating payment systems, handling real-time communication with WebSockets, and optimizing application performance.
 
-## 💼 Professional Experience
+I focus on writing clean, maintainable code, making thoughtful technical decisions, and turning business requirements into reliable software solutions.
 
-**Software Engineer | ZAPTA Tech**
+## 🛠️ Core Technologies
 
-Some highlights of my work:
+**Frontend:** React.js, Next.js, JavaScript, TypeScript
 
-- Optimized Next.js applications with TypeScript, SSR, and ISR, improving load times by **40%** and SEO by **25%**.
-- Built a multi-vendor e-commerce backend with NestJS, PostgreSQL, and Prisma, developing REST APIs for seller, product, buyer, and admin workflows.
-- Implemented Stripe and Cash on Delivery checkout using PaymentIntents, signed webhooks, idempotency, and PostgreSQL row-level locking for reliable concurrent transactions.
-- Integrated Stripe, geolocation APIs, and third-party services to enhance application functionality and workflows.
-- Built real-time chat with WebSockets, supporting direct/group messaging, live presence, and secure file uploads, improving user engagement by 30%.
-- Automated data workflows using Zapier and Google Sheets.
+**Backend:** Node.js, NestJS, Express.js, REST APIs
 
-## 🛠️ Tech Stack & Tools
+**Databases:** PostgreSQL, Prisma, TypeORM
 
-**Frontend Development**
-- React.js, Next.js, JavaScript (ES6+), TypeScript
-- Redux Toolkit, Zustand, Context API
-- Tailwind CSS, MUI, Ant Design, Shadcn/UI, Sass
+**State Management:** Redux Toolkit, Zustand, Context API
 
-**Backend Development**
-- Node.js, NestJS, Express.js
-- REST APIs, WebSockets, Socket.io
-- Authentication and third-party API integrations
+**UI & Styling:** Tailwind CSS, Material UI, Ant Design, Shadcn/UI, Sass
 
-**Databases & ORMs**
-- PostgreSQL, Prisma, TypeORM
+**Real-Time & Integrations:** WebSockets, Socket.io, Stripe, Third-Party APIs
 
-**Performance & Architecture**
-- Server-Side Rendering (SSR), Incremental Static Regeneration (ISR)
-- Core Web Vitals, Lazy Loading, API Optimization
+**Tools & Workflow:** Git, GitHub, Vite, Postman, Swagger, CI/CD
 
-**Tools & Workflow**
-- Git, GitHub, Vite, Postman, Swagger
-- CI/CD, Figma, Agile/Scrum
+## 🚀 Engineering Approach
 
-**Integrations**
-- Stripe, Zapier, Google Sheets, Geolocation APIs
+I believe good software engineering goes beyond writing code. It involves understanding business requirements, making thoughtful architectural decisions, solving engineering challenges, and delivering maintainable and reliable solutions.
 
-## 🚀 My Engineering Approach
-
-I believe great software engineering goes beyond writing code. It requires understanding business requirements, making thoughtful technical decisions, building maintainable systems, and delivering reliable solutions.
-
-I'm continuously learning, exploring better engineering practices, and improving my skills across frontend and backend development.
-
-## 🎓 Education
-
-**Bachelor of Science in Software Engineering**  
-The Islamia University | 2022
+I'm continuously improving my skills across frontend and backend development, with a particular interest in **Artificial Intelligence and its practical applications in software engineering**. I'm exploring emerging AI technologies and learning how to integrate AI capabilities into modern applications.
 
 ## 🤝 Let's Connect!
 
-I'm open to **international and remote Full-Stack Software Engineering opportunities**, collaborations, and discussions about building meaningful products.
+I'm currently open to **international and remote Full-Stack Software Engineering opportunities**, collaborations, and discussions about building meaningful software products.
 
 Feel free to explore my repositories, connect with me, or reach out. I'd be happy to collaborate!
+
 ---
 
 ⭐ *Thanks for visiting my GitHub profile!*
